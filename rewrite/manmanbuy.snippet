@@ -1,7 +1,9 @@
 # 慢慢买获取凭证
 # 订阅后打开慢慢买 App 进入签到页，再进一次大转盘页面；凭证无变化不重复通知，可长期开着
 # 定时任务：15 8 * * * https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/manmanbuy.js, tag=慢慢买签到, img-url=https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/img/manmanbuy.png, enabled=true
+
 ^https:\/\/basic-ucenter\.manmanbuy\.com\/user\/sign url script-request-body https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/manmanbuy-cookie.js
+
 ^https:\/\/apph5\.manmanbuy\.com\/(taolijin\/login|h5\/zhuanpan\/index)\.aspx url script-request-body https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/manmanbuy-cookie.js
 
 hostname = basic-ucenter.manmanbuy.com, apph5.manmanbuy.com
