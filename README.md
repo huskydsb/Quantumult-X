@@ -21,14 +21,14 @@ https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/gallery.jso
 
 | 脚本 | 用途 |
 | --- | --- |
-| `Scripts/manmanbuy.js` | 慢慢买签到 + 大转盘（每天 8:15） |
-| `Scripts/manmanbuy-cookie.js` | 慢慢买获取凭证 |
-| `Scripts/jlc.js` | 嘉立创签到（每天 8:09） |
-| `Scripts/jlctoken.js` | 嘉立创获取 Token |
-| `Scripts/hdl.js` | 海底捞获取 Cookie |
-| `Scripts/dns.js` | 清除 DNS 缓存 |
-| `Scripts/scamalytics.js` | IP 欺诈分查询（交互任务） |
-| `Scripts/ip-api.js` | 节点信息查询（geo_location_checker） |
+| [Scripts/manmanbuy.js](https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/manmanbuy.js) | 慢慢买签到 + 大转盘（每天 8:15） |
+| [Scripts/manmanbuy-cookie.js](https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/manmanbuy-cookie.js) | 慢慢买获取凭证 |
+| [Scripts/jlc.js](https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/jlc.js) | 嘉立创签到（每天 8:09） |
+| [Scripts/jlctoken.js](https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/jlctoken.js) | 嘉立创获取 Token |
+| [Scripts/hdl.js](https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/hdl.js) | 海底捞获取 Cookie |
+| [Scripts/dns.js](https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/dns.js) | 清除 DNS 缓存 |
+| [Scripts/scamalytics.js](https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/scamalytics.js) | IP 欺诈分查询（交互任务） |
+| [Scripts/ip-api.js](https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/ip-api.js) | 节点信息查询（geo_location_checker） |
 
 ## 图标合集
 
