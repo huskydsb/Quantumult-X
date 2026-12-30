@@ -1,6 +1,6 @@
 # Quantumult-X
 
-自用 Quantumult X 脚本与资源合集，包含任务合集和图标资源，订阅后可直接使用。
+自用 Quantumult X 脚本与资源合集，包含任务合集、获取凭证合集和图标合集，订阅后可直接使用。
 
 ## 任务合集（Gallery）
 
@@ -11,17 +11,21 @@
 - **Dns Clear Cache**：定时清除 DNS 缓存
 - **IP 欺诈分查询**：交互任务，查询当前出口 IP 的欺诈风险分
 
-签到类任务需配合获取凭证合集使用，一条订阅包含慢慢买、嘉立创、海底捞的凭证抓取，开启后打开对应 App 签到页面即可抓取，凭证无变化不重复通知。在 Quantumult X「重写」中添加远程重写订阅：
-
-```
-https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/rewrite/cookie.snippet
-```在 Quantumult X「任务」中添加 Gallery 订阅：
+在 Quantumult X「任务」中添加 Gallery 订阅：
 
 ```
 https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/gallery.json
 ```
 
-签到脚本一览：
+## 获取凭证合集
+
+签到类任务需配合获取凭证合集使用，一条订阅包含慢慢买、嘉立创、海底捞的凭证抓取，开启后打开对应 App 签到页面即可抓取，凭证无变化不重复通知。在 Quantumult X「重写」中添加远程重写订阅：
+
+```
+https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/rewrite/cookie.snippet
+```
+
+## 签到脚本一览
 
 | 脚本 | 用途 |
 | --- | --- |
