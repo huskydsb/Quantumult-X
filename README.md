@@ -17,7 +17,7 @@
 https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/gallery.json
 ```
 
-## 图标
+## 图标合集
 
 `img/` 目录存放图标资源：国旗图标合集可作为 Quantumult X 图标库订阅，策略组和节点换国旗图标时直接选用；其余为各任务的图标，统一 144×144。国旗图标合集订阅地址：
 
