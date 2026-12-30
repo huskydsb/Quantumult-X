@@ -17,6 +17,19 @@
 https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/gallery.json
 ```
 
+签到脚本一览：
+
+| 脚本 | 用途 |
+| --- | --- |
+| `Scripts/manmanbuy.js` | 慢慢买签到 + 大转盘（每天 8:15） |
+| `Scripts/manmanbuy-cookie.js` | 慢慢买获取凭证 |
+| `Scripts/jlc.js` | 嘉立创签到（每天 8:09） |
+| `Scripts/jlctoken.js` | 嘉立创获取 Token |
+| `Scripts/hdl.js` | 海底捞获取 Cookie |
+| `Scripts/dns.js` | 清除 DNS 缓存 |
+| `Scripts/scamalytics.js` | IP 欺诈分查询（交互任务） |
+| `Scripts/ip-api.js` | 节点信息查询（geo_location_checker） |
+
 ## 图标合集
 
 `img/` 目录存放图标资源：国旗图标合集可作为 Quantumult X 图标库订阅，策略组和节点换国旗图标时直接选用；其余为各任务的图标，统一 144×144。国旗图标合集订阅地址：
