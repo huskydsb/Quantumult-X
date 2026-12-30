@@ -30,6 +30,14 @@ https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/gallery.jso
 | [Scripts/scamalytics.js](https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/scamalytics.js) | IP 欺诈分查询（交互任务） |
 | [Scripts/ip-api.js](https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/ip-api.js) | 节点信息查询（geo_location_checker） |
 
+节点信息查询（ip-api.js）添加方法：在 Quantumult X 配置 `[general]` 段加入：
+
+```
+geo_location_checker = http://ip-api.com/json/?fields=8450015&lang=zh-CN, https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/ip-api.js
+```
+
+之后在策略组里点节点即可查看 IP、服务商、地区、时区、经纬度与货币信息。
+
 ## 图标合集
 
 `img/` 目录存放图标资源：国旗图标合集可作为 Quantumult X 图标库订阅，策略组和节点换国旗图标时直接选用；其余为各任务的图标，统一 144×144。国旗图标合集订阅地址：
