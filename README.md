@@ -1,6 +1,6 @@
 # Quantumult-X
 
-自用 Quantumult X 脚本与资源合集，包含任务合集、签到与工具脚本、获取凭证重写和图标资源，订阅后可直接使用。
+自用 Quantumult X 脚本与资源合集，包含任务合集和图标资源，订阅后可直接使用。
 
 ## 任务合集（Gallery）
 
@@ -9,14 +9,6 @@
 ```
 https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/gallery.json
 ```
-
-## 脚本
-
-`Scripts/` 目录存放各类脚本：签到脚本按时自动执行并通知结果；获取凭证脚本配合重写抓取登录凭证，凭证无变化时不重复通知；工具脚本包括 DNS 缓存清理、IP 欺诈分查询、节点信息查询等，随用随点。
-
-## 重写
-
-`rewrite/` 目录存放获取凭证的重写订阅。开启后打开对应 App 的签到页面即可自动抓取凭证，供签到脚本使用。在 Quantumult X「重写」中添加对应 snippet 即可。
 
 ## 图标
 
