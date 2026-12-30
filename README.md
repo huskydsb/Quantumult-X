@@ -44,5 +44,18 @@ https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/rewrite/jlc.snippet
 
 ## 图标
 
-- `img/flags-qx.json`：国旗图标合集（Quantumult X 图标订阅）
-- `img/*.png`：任务图标，144×144
+国旗图标合集订阅地址（Quantumult X 图标库添加）：
+
+```
+https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/img/flags-qx.json
+```
+
+任务图标（144×144）：
+
+```
+https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/img/dns.png
+https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/img/manmanbuy.png
+https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/img/jlc.png
+https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/img/chenguang.png
+https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/img/scamalytics.png
+```
