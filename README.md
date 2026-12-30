@@ -23,6 +23,8 @@
 https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/gallery.json
 ```
 
+[一键导入任务合集](https://quantumult.app/x/open-app/ui?module=gallery&type=task&action=add&content=%5B%22https%3A//raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/gallery.json%22%5D)（手机上点击直接打开 Quantumult X 添加）
+
 节点信息查询（ip-api.js）添加方法：在 Quantumult X 配置 `[general]` 段加入：
 
 ```
@@ -39,6 +41,8 @@ geo_location_checker = http://ip-api.com/json/?fields=8450015&lang=zh-CN, https:
 https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/rewrite/cookie.snippet
 ```
 
+[一键导入获取凭证合集](https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%20%5B%22https%3A//raw.githubusercontent.com/huskydsb/Quantumult-X/main/rewrite/cookie.snippet%2C%20tag%3D%5Cu83b7%5Cu53d6%5Cu51ed%5Cu8bc1%5Cu5408%5Cu96c6%2C%20enabled%3Dtrue%22%5D%7D)（手机上点击直接打开 Quantumult X 添加）
+
 ## 🎨 国旗图标合集
 
 `img/` 目录存放图标资源：国旗图标合集可作为 Quantumult X 图标库订阅，策略组和节点换国旗图标时直接选用；其余为各任务的图标，统一 144×144。国旗图标合集订阅地址：
@@ -46,3 +50,5 @@ https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/rewrite/cookie.snip
 ```
 https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/img/flags-qx.json
 ```
+
+[一键导入国旗图标合集](https://quantumult.app/x/open-app/ui?module=gallery&type=icon&action=add&content=%5B%22https%3A//raw.githubusercontent.com/huskydsb/Quantumult-X/main/img/flags-qx.json%22%5D)（手机上点击直接打开 Quantumult X 添加）
