@@ -4,7 +4,14 @@
 
 ## 任务合集（Gallery）
 
-把常用签到与工具任务打包成一个合集，订阅一次即可批量导入，不用逐条添加任务。在 Quantumult X「任务」中添加 Gallery 订阅：
+把常用签到与工具任务打包成一个合集，订阅一次即可批量导入，不用逐条添加任务。合集包含：
+
+- **慢慢买签到**：每日签到领积分，含大转盘免费次数查询
+- **嘉立创签到**：每日签到领积分
+- **Dns Clear Cache**：定时清除 DNS 缓存
+- **IP 欺诈分查询**：交互任务，查询当前出口 IP 的欺诈风险分
+
+签到类任务需配合 `rewrite/` 里的获取凭证重写使用，开启后打开对应 App 签到页面即可抓取凭证。在 Quantumult X「任务」中添加 Gallery 订阅：
 
 ```
 https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/gallery.json
