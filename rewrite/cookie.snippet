@@ -1,0 +1,15 @@
+# 获取凭证合集（慢慢买 / 嘉立创 / 海底捞）
+# 订阅后打开对应 App 进入签到页面即可抓取凭证；凭证无变化不重复通知，可长期开着
+# 配合任务合集使用：https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/gallery.json
+
+# 慢慢买
+^https:\/\/basic-ucenter\.manmanbuy\.com\/user\/sign url script-request-body https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/manmanbuy-cookie.js
+^https:\/\/apph5\.manmanbuy\.com\/(taolijin\/login|h5\/zhuanpan\/index)\.aspx url script-request-body https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/manmanbuy-cookie.js
+
+# 嘉立创
+^https:\/\/m\.jlc\.com\/api\/appPlatform\/center\/order\/setting\/list url script-request-header https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/jlctoken.js
+
+# 海底捞
+^https:\/\/superapp-public\.kiwa-tech\.com\/activity\/wxapp\/signin\/query url script-request-header https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/hdl.js
+
+hostname = basic-ucenter.manmanbuy.com, apph5.manmanbuy.com, m.jlc.com, superapp-public.kiwa-tech.com
