@@ -11,7 +11,11 @@
 - **Dns Clear Cache**：定时清除 DNS 缓存
 - **IP 欺诈分查询**：交互任务，查询当前出口 IP 的欺诈风险分
 
-签到类任务需配合 `rewrite/` 里的获取凭证重写使用，开启后打开对应 App 签到页面即可抓取凭证。在 Quantumult X「任务」中添加 Gallery 订阅：
+签到类任务需配合获取凭证合集使用，一条订阅包含慢慢买、嘉立创、海底捞的凭证抓取，开启后打开对应 App 签到页面即可抓取，凭证无变化不重复通知。在 Quantumult X「重写」中添加远程重写订阅：
+
+```
+https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/rewrite/cookie.snippet
+```在 Quantumult X「任务」中添加 Gallery 订阅：
 
 ```
 https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/gallery.json
