@@ -3,7 +3,7 @@
   "description": "Task Gallery",
   "task": [
     "event-interaction https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/scamalytics.js, tag=IP欺诈分查询, img-url=https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/img/scamalytics.png, enabled=true",
-    "5 0 * * * https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/dns.js, tag=𝑫𝒏𝒔 𝑪𝒍𝒆𝒂𝒓 𝑪𝒂𝒄𝒉𝒆, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Lab.png, enabled=true",
+    "5 0 * * * https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/dns.js, tag=𝑫𝒏𝒔 𝑪𝒍𝒆𝒂𝒓 𝑪𝒂𝒄𝒉𝒆, img-url=https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/img/dns.png, enabled=true",
     "15 8 * * * https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/manmanbuy.js, tag=慢慢买签到, img-url=https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/img/manmanbuy.png, enabled=true",
     "9 8 * * * https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/jlc.js, tag=嘉立创签到, img-url=https://images.weserv.nl/?url=www.jlcgroup.cn/ssr/img/know_group_pic.a80459a.png&w=144&h=144&fit=cover&output=png, enabled=true"
   ]
