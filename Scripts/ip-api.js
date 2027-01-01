@@ -1,5 +1,5 @@
 // 节点信息查询（IP，服务商，国家，地区，城市，时区，经纬度）
-// geo_location_checker = https://ipwho.is/?lang=zh-CN, https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/ip-api.js
+// geo_location_checker = https://get.geojs.io/v1/ip/geo.json, https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/ip-api.js
 
 function flagEmoji(code) {
   if (!code || code.length !== 2) return "";
@@ -17,8 +17,8 @@ try {
   const country = (obj.country_code || obj.countryCode || "").toUpperCase();
   const region = obj.regionName || obj.region || "高谭市";
   const city = obj.city || "";
-  const isp = conn.isp || conn.org || obj.isp || obj.org || "Cross-GFW.org";
-  const asn = conn.asn ? "AS" + conn.asn : (obj.as || "");
+  const isp = conn.isp || conn.org || obj.organization_name || obj.isp || obj.org || "Cross-GFW.org";
+  const asn = (conn.asn || obj.asn) ? "AS" + (conn.asn || obj.asn) : (obj.as || "");
   const ipAddr = obj.ip || obj.query || "";
   const tz = (obj.timezone && obj.timezone.id) || obj.timezone || "";
   const lon = obj.longitude !== undefined ? obj.longitude : obj.lon;
