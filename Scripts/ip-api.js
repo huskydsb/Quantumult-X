@@ -14,7 +14,7 @@ try {
 
   const conn = obj.connection || {};
   const flag = (obj.flag && obj.flag.emoji) || flagEmoji(obj.country_code || obj.countryCode);
-  const country = obj.country === "中华民国" ? "台湾" : (obj.country || obj.country_code || obj.countryCode || "");
+  const country = (obj.country_code || obj.countryCode || "").toUpperCase();
   const region = obj.regionName || obj.region || "高谭市";
   const city = obj.city || "";
   const isp = conn.isp || conn.org || obj.isp || obj.org || "Cross-GFW.org";
