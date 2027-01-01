@@ -1,5 +1,5 @@
 // 节点信息查询（IP，服务商，国家，时区，经纬度，货币）
-// geo_location_checker = http://ip-api.com/json/?fields=8450015&lang=zh-CN, https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/ip-api.js
+// geo_location_checker = https://ipwho.is/?lang=zh-CN, https://raw.githubusercontent.com/huskydsb/Quantumult-X/main/Scripts/ip-api.js
 
 function flagEmoji(code) {
   if (!code || code.length !== 2) return "";
@@ -52,17 +52,17 @@ const CURRENCY = {
 try {
   if ($response.statusCode !== 200) throw new Error("HTTP " + $response.statusCode);
   const obj = JSON.parse($response.body);
-  if (obj.status && obj.status !== "success") throw new Error(obj.message || "查询失败");
+  if (obj.success === false) throw new Error(obj.message || "查询失败");
 
-  const flag = flagEmoji(obj.countryCode);
-  const country = obj.country === "中华民国" ? "台湾" : (obj.country || obj.countryCode || "");
-  const region = obj.regionName || "高谭市";
+  const flag = flagEmoji(obj.country_code);
+  const country = obj.country === "中华民国" ? "台湾" : (obj.country || obj.country_code || "");
+  const region = obj.region || "高谭市";
   const city = obj.city || "";
-  const isp = obj.isp || "Cross-GFW.org";
+  const isp = (obj.connection && (obj.connection.isp || obj.connection.org)) || "Cross-GFW.org";
 
   const title = [flag, country, region, city].filter(Boolean).join("  ");
-  const subtitle = obj.as || isp;
-  const ip = (obj.query || "") + flag;
+  const subtitle = (obj.connection && obj.connection.asn ? "AS" + obj.connection.asn + " " + (obj.connection.org || isp) : isp);
+  const ip = (obj.ip || "") + flag;
 
   const lines = [
     "------------------------------",
@@ -71,10 +71,10 @@ try {
     "",
     "🌍地区:" + region,
     "",
-    "🗺️IP地址:" + (obj.query || "") + flag
+    "🗺️IP地址:" + (obj.ip || "") + flag
   ];
-  if (obj.timezone) lines.push("", "🕗时区:" + obj.timezone);
-  if (obj.lon !== undefined && obj.lat !== undefined) lines.push("", "📍经纬度：" + obj.lon + "," + obj.lat);
+  if (obj.timezone && obj.timezone.id) lines.push("", "🕗时区:" + obj.timezone.id);
+  if (obj.longitude !== undefined && obj.latitude !== undefined) lines.push("", "📍经纬度：" + obj.longitude + "," + obj.latitude);
   if (obj.currency) lines.push("", "🪙货币:" + obj.currency + (CURRENCY[obj.currency] || ""));
 
   $done({ title, subtitle, ip, description: lines.join("\n") });
